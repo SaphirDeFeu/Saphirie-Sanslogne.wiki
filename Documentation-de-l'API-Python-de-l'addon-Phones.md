@@ -70,14 +70,14 @@ Classe utilisée pour interagir avec les sons du joueur
   
 **Renvois:** La variable correspondante de type `Sound`
 
-### `void play(Sound id, float volume, float pitch)`
+### `void Sounds.play(Sound id, float volume, float pitch)`
 **Bref:** Joues le son spécifié à un volume et hauteur spécifiée au joueur qui a ouvert le téléphone.  
 **Paramètres:**
 - `id` - Le son
 - `volume` - Un volume. Par défaut 1.0
 - `pitch` - La hauteur, comprise entre 0.0 et 2.0. Par défaut 1.0
 
-### `void play(Sound id)`
+### `void Sounds.play(Sound id)`
 **Bref:** Joues le son spécifié à un volume par défaut et hauteur par défaut.  
 **Paramètres:**
 - `id` - Le son
