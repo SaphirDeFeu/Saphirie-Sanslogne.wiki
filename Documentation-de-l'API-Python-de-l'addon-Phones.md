@@ -9,6 +9,7 @@ L'addon Phones est un addon du plugin MINIGAMELOLCOW permettant l'utilisation et
 - [Item](#Item)
 - [InteractiveHandlers](#InteractiveHandlers)
 - [Sounds](#Sounds)
+- [Server](#Server)
 
 # __app
 Variable globale de type DICTIONNAIRE stockant des informations sur l'application.
@@ -81,3 +82,12 @@ Classe utilisée pour interagir avec les sons du joueur
 **Bref:** Joues le son spécifié à un volume par défaut et hauteur par défaut.  
 **Paramètres:**
 - `id` - Le son
+
+# Server
+Classe utilisée pour interagir avec le serveur
+
+## Méthodes
+### `void Server.dispatchCommand(string cmd)`
+**Bref:** Envois la commande spécifiée pour que le serveur l'exécute.
+**Paramètres:**
+- `cmd` - La commande à exécuter
