@@ -88,6 +88,6 @@ Classe utilisée pour interagir avec le serveur
 
 ## Méthodes
 ### `void Server.dispatchCommand(string cmd)`
-**Bref:** Envois la commande spécifiée pour que le serveur l'exécute.
+**Bref:** Envois la commande spécifiée pour que le serveur l'exécute.  
 **Paramètres:**
 - `cmd` - La commande à exécuter
